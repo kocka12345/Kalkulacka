@@ -1,6 +1,6 @@
 <h1>Jednoduchá konzolová kalkulačka v Pythonu</h1>
 
-Tento projekt je jednoduchá kalkulačka spouštěná v příkazové řádce (CLI) napsaná v jazyce Python. Umožňuje uživateli provádět základní matematické operace v nekonečné smyčce, dokud se nerozhodne program ukončit.
+Jednoduchá kalkulačka.
 
 <h2>🚀 Funkce</h2>
 
@@ -12,9 +12,4 @@ Ochrana proti neplatnému číselnému vstupu (např. zadání textu místo čí
 
 Ochrana proti dělení nulou.
 
-Opakované použití: Program se spouští v cyklu a po každé operaci se dotáže, zda chcete pokračovat.
-
-<h2>🛠️ Požadavky</h2>
-
-Installed Python 3.x
 
